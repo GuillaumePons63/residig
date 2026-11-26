@@ -31,3 +31,5 @@ SAVOIR DEVENIR est ce que nous appelons la ***digitalité***. Elle est la princi
 ![Couverture livre Digitalisme](/livres/digitalisme.png)
 
 [COMMANDER](/contact)
+
+[IMPRIMER](/contact)
